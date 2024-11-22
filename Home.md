@@ -1,1 +1,1 @@
-Welcome to the ldapx wiki!
+Welcome to the `ldapx` wiki!
